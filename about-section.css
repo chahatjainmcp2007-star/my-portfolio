@@ -1,0 +1,36 @@
+/* ABOUT ME SECTION */
+
+.about {
+    height: calc(100vh - 65px);
+    background-color: #b5adad;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px;
+}
+
+.about-text {
+    width: 60%;
+}
+
+.about-text h1 {
+    color: white;
+    font-size: 25px;
+    line-height: 1.9;
+}
+
+.about-text p {
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.picture {
+    width: 28%;
+    height: 268px;
+    background-color: white;
+    border-radius: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #555;
+}

@@ -1,0 +1,424 @@
+* 
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}.hero {
+    height: 90vh;
+    background-color: #E8E6D9;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero h2 {
+    font-family: 'great vibes', cursive;
+    font-size: 40px;
+    color: #B52A2A;
+    margin: 0;
+}
+
+.hero h1 {
+    font-size: 150px;
+    color: #311D1C;
+    margin: 0;
+    letter-spacing: -5px;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    width: 100%;
+    height: 65px;
+    background-color: #B52A2A;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 15px;
+    position: fixed;
+    z-index: 1000px;
+}
+
+.logo {
+    color: white;
+    font-size: 20px;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 28px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.nav-links a:hover {
+    color: #dddddd;
+}
+
+/* Simple mobile layout */
+@media (max-width: 600px) {
+    .navbar {
+        height: auto;
+        min-height: 65px;
+        padding: 15px;
+        flex-wrap: wrap;
+        gap: 14px;
+    }
+
+    .nav-links {
+        gap: 14px;
+        flex-wrap: wrap;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+}
+/* ABOUT SECTION */
+
+.about {
+    background-color: #E8E6D9;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 15px;
+    box-sizing: border-box;
+}
+
+.text h1 {
+    color: #B52A2A;
+    font-size: 70px;
+    line-height: 1.1;
+}
+
+.text p {
+    font-size: 30px;
+    line-height: 35px;
+    color: #B52A2A;
+}
+
+.picture {
+    width: 425px;
+    height: 515px;
+    border-radius: 45px;
+    overflow: hidden;
+}
+
+.picture img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+/* PROJECTS SECTION */
+
+.projects {
+    background-color: #B52A2A;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px;
+    box-sizing: border-box;
+}
+
+.projects h1 {
+    color: #E8E6D9;
+    font-size: 55px;
+    font-weight: normal;
+}
+
+.left-boxes,
+.right-boxes {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.project-box {
+    width: 300px;
+    height: 300px;
+    background-color: #FEC200;
+    border-radius: 45px;
+    overflow: hidden;
+}
+.project-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+/* PROJECT DETAIL SECTION */
+
+.project-detail {
+    background-color: #d8d8d8;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 25px;
+    box-sizing: border-box;
+}
+
+.project-text {
+    width: 45%;
+}
+
+.project-text h1 {
+    font-family: Georgia, serif;
+    font-size: 60px;
+    font-weight: normal;
+    margin-bottom: 35px;
+}
+
+.project-text p {
+    font-family: Georgia, serif;
+    font-size: 18px;
+    line-height: 23px;
+}
+
+.project-images {
+    display: grid;
+    grid-template-columns: 300px 300px;
+    grid-template-rows: 300px 300px;
+    gap: 15px;
+    width: auto;
+}
+
+.image-box {
+    width: 300px;
+    height: 300px;
+    border-radius: 25px;
+    overflow: hidden;
+}
+
+.image-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+/* CONTACT SECTION */
+
+.contact {
+    background-color: #E8E6D9;
+    height: 360px;
+    padding: 25px 75px;
+    box-sizing: border-box;
+}
+
+.contact h1 {
+    text-align: center;
+    color: #B52A2A;
+    font-size: 28px;
+    margin-bottom: 50px;
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto;
+    column-gap: 100px;
+    row-gap: 75px;
+    width: 100%;
+}
+
+.contact-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 170px;
+    justify-self: center;
+}
+
+.button {
+    background-color: #B52A2A;
+    color: #E8E6D9;
+    width: 170px;
+    padding: 10px;
+    border-radius: 30px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.contact-item p {
+    color: black;
+    margin-top: 10px;
+    margin-left: 5px;
+}
+
+/* hover for PROJECTRS */
+/* IMAGE HOVER EFFECT */
+
+.project-box {
+    transition: transform 0.3s ease;
+}
+
+.project-box:hover {
+    transform: scale(1.08);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+/* ALTERNATE PROJECT COLOURS */
+
+.project-one {
+    background-color: #E8E6D9;
+}
+
+.project-one h1 {
+    color: #B52A2A;
+}
+
+.project-two {
+    background-color: #B52A2A;
+}
+
+.project-two h1 {
+    color: #E8E6D9;
+}
+
+.project-two p {
+    color: #E8E6D9;
+}
+.project-three {
+    background-color: #E8E6D9;
+}
+
+.project-three h1 {
+    color: #B52A2A;
+}
+
+.project-three p {
+    color: #B52A2A;
+}
+
+.project-four {
+    background-color: #B52A2A;
+}
+
+.project-four h1,
+.project-four p {
+    color: #E8E6D9;
+}
+.project-box {
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.project-box:hover {
+    transform: scale(1.08);
+}
+
+.projects a {
+    text-decoration: none;
+    display: block;
+}
+html {
+    scroll-behavior: smooth;
+}
+section {
+    scroll-margin-top: 70px;
+}
+@media (max-width: 600px) {
+
+    .navbar {
+        padding: 15px;
+        flex-wrap: wrap;
+    }
+
+    .logo {
+        font-size: 18px;
+    }
+
+    .nav-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+}
+@media (max-width: 600px) {
+
+    /* ABOUT SECTION */
+    .about {
+        flex-direction: column;
+        height: auto;
+        padding: 30px 20px;
+    }
+
+    .text {
+        width: 100%;
+    }
+
+    .picture {
+        width: 200px;
+        height: 250px;
+        margin: 20px auto;
+    }
+
+    /* PROJECTS OVERVIEW */
+    .projects {
+        height: auto;
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .left-boxes,
+    .right-boxes {
+        width: 100%;
+    }
+
+    /* INDIVIDUAL PROJECT SECTIONS */
+    .project-detail {
+        flex-direction: column;
+        height: auto;
+        padding: 30px 20px;
+    }
+
+    .project-text {
+        width: 100%;
+    }
+
+    .project-text h1 {
+        font-size: 40px;
+    }
+
+    .project-images {
+        width: 100%;
+        margin-top: 20px;
+        gap: 8px;
+    }
+
+    .image-box {
+        width: 100%;
+        height: 150px;
+    }
+
+    /* CONTACT SECTION */
+    .contact {
+        height: auto;
+        padding: 30px 20px;
+    }
+
+    .contact-container {
+        grid-template-columns: 1fr 1fr;
+        column-gap: 15px;
+        row-gap: 40px;
+    }
+
+}
