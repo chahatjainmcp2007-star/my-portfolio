@@ -38,6 +38,13 @@ section {
     letter-spacing: 1px;
 }
 
+.hamburger {
+    display: none;
+    color: white;
+    font-size: 26px;
+    cursor: pointer;
+}
+
 .nav-links {
     display: flex;
     gap: 28px;
@@ -89,7 +96,7 @@ section {
     display: block;
 }
 
-/* PROJECTS SECTION */
+/* PROJECTS OVERVIEW SECTION */
 .projects {
     background-color: #B52A2A;
     min-height: 100vh;
@@ -268,28 +275,40 @@ section {
     margin-top: 10px;
 }
 
-/* MOBILE LAYOUT (Unified & Fixed) */
+/* MOBILE & PORTRAIT LAYOUT */
 @media (max-width: 768px) {
-    /* NAVBAR */
+    /* NAVBAR & HAMBURGER */
     .navbar {
         height: auto;
         min-height: 65px;
-        padding: 15px;
+        padding: 15px 20px;
         flex-wrap: wrap;
-        gap: 12px;
     }
 
     .logo {
         font-size: 18px;
     }
 
+    .hamburger {
+        display: block;
+    }
+
     .nav-links {
-        flex-wrap: wrap;
-        gap: 12px;
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background-color: #B52A2A;
+        padding: 15px 0 5px;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .nav-links.active {
+        display: flex;
     }
 
     .nav-links a {
-        font-size: 12px;
+        font-size: 15px;
     }
 
     /* ABOUT SECTION */
@@ -330,6 +349,7 @@ section {
 
     .projects h1 {
         font-size: 40px;
+        text-align: center;
     }
 
     .left-boxes,
@@ -338,10 +358,14 @@ section {
         align-items: center;
     }
 
+    .projects a {
+        width: 100%;
+        max-width: 300px;
+    }
+
     .project-box {
         width: 100%;
-        max-width: 320px;
-        height: 260px;
+        height: 250px;
     }
 
     /* INDIVIDUAL PROJECT SECTIONS */
@@ -362,7 +386,7 @@ section {
 
     .project-images {
         width: 100%;
-        grid-template-columns: 1fr; /* Stacks into 1 clean column on mobile */
+        grid-template-columns: 1fr;
         grid-template-rows: auto;
         margin-top: 25px;
         gap: 14px;
