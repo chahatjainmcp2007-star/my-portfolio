@@ -10,6 +10,8 @@
 
     <nav class="navbar">
         <div class="logo">CHAHAT JAIN</div>
+        <div class="hamburger" id="hamburger">&#9776;</div>
+        
 
         <div class="nav-links">
             <a href="#aboutme">ABOUT</a>
@@ -260,5 +262,19 @@
     </div>
 
 </section>
+<script>
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.querySelector('.nav-links');
+
+    hamburger.addEventListener('click', () => {
+        navLinks.classList.toggle('active');
+    });
+
+    document.querySelectorAll('.nav-links a').forEach(link => {
+        link.addEventListener('click', () => {
+            navLinks.classList.remove('active');
+        });
+    });
+</script>
 </body>
 </html>
